@@ -1,0 +1,66 @@
+Test Girdisi: 34ABC12
+==================================================
+
+######################################################################
+       TURING MAKİNESİ PLAKA FORMATI TANIYICI (NNLLNNN) RAPORU       
+######################################################################
+Kritik Tasarım Gereksinimleri Durum Geçişleri ile Modellenmiştir:
+  1. Girdi uzunluğu tam olarak 7 karakter olmalıdır (Eksik/Fazla -> RED).
+  2. İlk iki karakter rakam (N), 3. ve 4. karakter büyük harf (L) olmalıdır.
+  3. Son üç karakter rakam (N) olmalıdır.
+  4. Beklenen yerde yanlış tipte karakter varsa doğrudan RED.
+  5. Küçük harfler (a-z) kesinlikle kabul edilmez (RED).
+----------------------------------------------------------------------
+Analiz Edilen Girdi: '34ABC12'
+######################################################################
+
+--- ADIM ADIM SİMÜLASYON ÇIKTISI BAŞLIYOR ---
+Adım 0:
+  Mevcut Durum  : q0
+  Okunan Sembol : 3
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 34ABC12
+                  ^
+  Açıklama      : 1. karakter rakam ('3') okundu. Beklenen format sağlandı, q1 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 1:
+  Mevcut Durum  : q1
+  Okunan Sembol : 4
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 34ABC12
+                   ^
+  Açıklama      : 2. karakter rakam ('4') okundu. Beklenen format sağlandı, q2 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 2:
+  Mevcut Durum  : q2
+  Okunan Sembol : A
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 34ABC12
+                    ^
+  Açıklama      : 3. karakter büyük harf ('A') okundu. Beklenen format sağlandı, q3 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 3:
+  Mevcut Durum  : q3
+  Okunan Sembol : B
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 34ABC12
+                     ^
+  Açıklama      : 4. karakter büyük harf ('B') okundu. Beklenen format sağlandı, q4 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 4:
+  Mevcut Durum  : q4
+  Okunan Sembol : C
+  Kafa Hareketi : Sabit (S)
+  Bant İçeriği  : 34ABC12
+                      ^
+  Açıklama      : HATA: 5. karakter rakam olmalı, ancak harf ('C') okundu.
+------------------------------------------------------------
+--- SİMÜLASYON TAMAMLANDI ---
+
+============================================================
+                        SONUÇ EKRANI                        
+============================================================
+RED
+Ayrıntı: HATA: 5. karakter rakam olmalı, ancak harf ('C') okundu.
+============================================================
+

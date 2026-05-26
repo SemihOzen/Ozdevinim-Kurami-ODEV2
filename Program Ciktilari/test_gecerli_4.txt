@@ -1,0 +1,90 @@
+Test Girdisi: 99TR001
+==================================================
+
+######################################################################
+       TURING MAKİNESİ PLAKA FORMATI TANIYICI (NNLLNNN) RAPORU       
+######################################################################
+Kritik Tasarım Gereksinimleri Durum Geçişleri ile Modellenmiştir:
+  1. Girdi uzunluğu tam olarak 7 karakter olmalıdır (Eksik/Fazla -> RED).
+  2. İlk iki karakter rakam (N), 3. ve 4. karakter büyük harf (L) olmalıdır.
+  3. Son üç karakter rakam (N) olmalıdır.
+  4. Beklenen yerde yanlış tipte karakter varsa doğrudan RED.
+  5. Küçük harfler (a-z) kesinlikle kabul edilmez (RED).
+----------------------------------------------------------------------
+Analiz Edilen Girdi: '99TR001'
+######################################################################
+
+--- ADIM ADIM SİMÜLASYON ÇIKTISI BAŞLIYOR ---
+Adım 0:
+  Mevcut Durum  : q0
+  Okunan Sembol : 9
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 99TR001
+                  ^
+  Açıklama      : 1. karakter rakam ('9') okundu. Beklenen format sağlandı, q1 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 1:
+  Mevcut Durum  : q1
+  Okunan Sembol : 9
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 99TR001
+                   ^
+  Açıklama      : 2. karakter rakam ('9') okundu. Beklenen format sağlandı, q2 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 2:
+  Mevcut Durum  : q2
+  Okunan Sembol : T
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 99TR001
+                    ^
+  Açıklama      : 3. karakter büyük harf ('T') okundu. Beklenen format sağlandı, q3 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 3:
+  Mevcut Durum  : q3
+  Okunan Sembol : R
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 99TR001
+                     ^
+  Açıklama      : 4. karakter büyük harf ('R') okundu. Beklenen format sağlandı, q4 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 4:
+  Mevcut Durum  : q4
+  Okunan Sembol : 0
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 99TR001
+                      ^
+  Açıklama      : 5. karakter rakam ('0') okundu. Beklenen format sağlandı, q5 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 5:
+  Mevcut Durum  : q5
+  Okunan Sembol : 0
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 99TR001
+                       ^
+  Açıklama      : 6. karakter rakam ('0') okundu. Beklenen format sağlandı, q6 durumuna geçiliyor.
+------------------------------------------------------------
+Adım 6:
+  Mevcut Durum  : q6
+  Okunan Sembol : 1
+  Kafa Hareketi : Sağ (R)
+  Bant İçeriği  : 99TR001
+                        ^
+  Açıklama      : 7. karakter rakam ('1') okundu. 7 karakter başarıyla tarandı, uzunluk kontrolü (q7) için sağa geçiliyor.
+------------------------------------------------------------
+Adım 7:
+  Mevcut Durum  : q7
+  Okunan Sembol : boşluk
+  Kafa Hareketi : Sabit (S)
+  Bant İçeriği  : 99TR001
+                         ^
+  Açıklama      : Girdi sonu (boşluk) doğrulandı. Fazladan karakter yok. Plaka formatı (NNLLNNN) BAŞARIYLA TANINDI.
+------------------------------------------------------------
+--- SİMÜLASYON TAMAMLANDI ---
+
+============================================================
+                        SONUÇ EKRANI                        
+============================================================
+KABUL
+Ayrıntı: Girdi tam olarak NNLLNNN formatına uygundur.
+============================================================
+

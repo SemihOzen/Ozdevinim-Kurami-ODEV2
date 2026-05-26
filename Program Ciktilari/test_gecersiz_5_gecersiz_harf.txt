@@ -1,0 +1,34 @@
+Test Girdisi: ?4AB123
+==================================================
+
+######################################################################
+       TURING MAKİNESİ PLAKA FORMATI TANIYICI (NNLLNNN) RAPORU       
+######################################################################
+Kritik Tasarım Gereksinimleri Durum Geçişleri ile Modellenmiştir:
+  1. Girdi uzunluğu tam olarak 7 karakter olmalıdır (Eksik/Fazla -> RED).
+  2. İlk iki karakter rakam (N), 3. ve 4. karakter büyük harf (L) olmalıdır.
+  3. Son üç karakter rakam (N) olmalıdır.
+  4. Beklenen yerde yanlış tipte karakter varsa doğrudan RED.
+  5. Küçük harfler (a-z) kesinlikle kabul edilmez (RED).
+----------------------------------------------------------------------
+Analiz Edilen Girdi: '?4AB123'
+######################################################################
+
+--- ADIM ADIM SİMÜLASYON ÇIKTISI BAŞLIYOR ---
+Adım 0:
+  Mevcut Durum  : q0
+  Okunan Sembol : ?
+  Kafa Hareketi : Sabit (S)
+  Bant İçeriği  : ?4AB123
+                  ^
+  Açıklama      : HATA: Bantta alfabemize (0-9, A-Z) ait olmayan yabancı bir sembol ('?') okundu!
+------------------------------------------------------------
+--- SİMÜLASYON TAMAMLANDI ---
+
+============================================================
+                        SONUÇ EKRANI                        
+============================================================
+RED
+Ayrıntı: HATA: Bantta alfabemize (0-9, A-Z) ait olmayan yabancı bir sembol ('?') okundu!
+============================================================
+
